@@ -64,6 +64,7 @@ print(vec)
 vec = np.zeros((10, 10))
 vec[0, :] = vec[-1, :] = vec[:, 0] = vec[:, -1] = 1
 print(vec)
+#Cause merge conflict
 #Start of Branch
 
 #16
