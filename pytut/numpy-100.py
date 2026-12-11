@@ -1,4 +1,4 @@
-#1 - Main Version
+#1 - Conflict Version
 import numpy as np
 
 #2
@@ -6,18 +6,18 @@ print(np.__version__)
 #np.show_config()
 
 #3
-vec0 = np.zeros(10)
-print(vec0)
+vec = np.zeros(10)
+print(vec)
 
 #4
-print(vec0.nbytes)
+print(vec.nbytes)
 
 #5
 # python3 -c "import numpy; numpy.info(numpy.add)"
 
 #6
-vec0[4] = 1
-print(vec0)
+vec[4] = 1
+print(vec)
 
 #7
 vec = np.arange(10,50)
